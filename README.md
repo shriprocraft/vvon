@@ -12,13 +12,16 @@ Then open http://localhost:3000. No `npm install` is needed: the server has zero
 | Command | What it does |
 |---|---|
 | `npm run dev` / `npm start` | Start the local site (clean URLs, `/blank` → `/blog` redirect, 404 page) |
-| `npm run build` | Regenerate the pages after editing `build.py` (needs Python + Pillow) |
+| `npm run build` | Regenerate the pages after editing `build.py`, and write the deploy folder `dist/` (needs Python 3 only, no packages) |
 | `npm run build:dev` | Build, then start the server |
+| `npm run preview` | Serve `dist/`: the exact files Vercel deploys |
+
+## Deploying to Vercel
+`vercel.json` sets everything: build command `python3 build.py`, output directory `dist`, no framework preset. The build uses only the Python standard library, so nothing needs installing. `dist/` contains only public files. `build.py`, `content/`, `_source-images/` and these notes are not published. `.vercelignore` also keeps `_source-images/` out of the upload.
 
 ## Edit content
 All page text lives in `build.py` (one shared layout for header, footer, SEO and structured data). After editing, run:
 ```
-pip install pillow   # first time only
 python build.py
 ```
 Blog article bodies are in `content/post1.html` and `content/post2.html`.

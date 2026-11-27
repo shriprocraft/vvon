@@ -7,6 +7,7 @@
     "dev": "node serve.js",
     "start": "node serve.js",
     "build": "python build.py",
-    "build:dev": "python build.py && node serve.js"
+    "build:dev": "python build.py && node serve.js",
+    "preview": "node serve.js dist"
   }
 }

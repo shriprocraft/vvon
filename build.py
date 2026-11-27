@@ -11,8 +11,9 @@ import html
 import json
 import os
 import re
-
-from PIL import Image
+import shutil
+import struct
+import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://www.vvon.in"
@@ -61,10 +62,39 @@ def esc(s):
 _dims = {}
 
 
+def webp_size(path):
+    """Return (width, height) of a WebP file by reading its header.
+
+    Pure standard library, so the build runs on any Python 3 (including Vercel's
+    Linux build image) without installing Pillow.
+    """
+    with open(path, "rb") as f:
+        head = f.read(30)
+    if len(head) < 30 or head[:4] != b"RIFF" or head[8:12] != b"WEBP":
+        raise ValueError(f"not a WebP file: {path}")
+    chunk = head[12:16]
+    if chunk == b"VP8X":  # extended: 24-bit canvas width-1 / height-1
+        w = int.from_bytes(head[24:27], "little") + 1
+        h = int.from_bytes(head[27:30], "little") + 1
+    elif chunk == b"VP8 ":  # lossy: 14-bit dimensions after the start code
+        if head[23:26] != b"\x9d\x01\x2a":
+            raise ValueError(f"bad VP8 start code: {path}")
+        w, h = struct.unpack("<HH", head[26:30])
+        w, h = w & 0x3FFF, h & 0x3FFF
+    elif chunk == b"VP8L":  # lossless: packed 14-bit width-1 / height-1
+        if head[20] != 0x2F:
+            raise ValueError(f"bad VP8L signature: {path}")
+        bits = int.from_bytes(head[21:25], "little")
+        w = (bits & 0x3FFF) + 1
+        h = ((bits >> 14) & 0x3FFF) + 1
+    else:
+        raise ValueError(f"unsupported WebP chunk {chunk!r}: {path}")
+    return w, h
+
+
 def dims(name):
     if name not in _dims:
-        with Image.open(os.path.join(IMG_DIR, f"{name}-1600.webp")) as im:
-            _dims[name] = im.size
+        _dims[name] = webp_size(os.path.join(IMG_DIR, f"{name}-1600.webp"))
     return _dims[name]
 
 
@@ -864,6 +894,25 @@ def sitemap():
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{items}</urlset>\n'
 
 
+# Deploy output. Only public site files are copied into dist/, so build.py,
+# content/, _source-images/ and project notes are never published.
+DIST = os.path.join(ROOT, "dist")
+PUBLIC_FILES = ["index.html", "404.html", "robots.txt", "sitemap.xml"]
+PUBLIC_DIRS = ["assets", "services", "about-us", "get-a-quote", "blog", "blank", "post"]
+
+
+def export_dist():
+    if os.path.isdir(DIST):
+        shutil.rmtree(DIST)
+    os.makedirs(DIST)
+    for rel in PUBLIC_FILES:
+        shutil.copy2(os.path.join(ROOT, rel), os.path.join(DIST, rel))
+    for rel in PUBLIC_DIRS:
+        shutil.copytree(os.path.join(ROOT, rel), os.path.join(DIST, rel))
+    count = sum(len(files) for _, _, files in os.walk(DIST))
+    print(f"exported {count} files to dist/")
+
+
 if __name__ == "__main__":
     write("index.html", home())
     write("services/index.html", services())
@@ -876,3 +925,5 @@ if __name__ == "__main__":
     write("404.html", notfound())
     write("sitemap.xml", sitemap())
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    if "--no-dist" not in sys.argv:
+        export_dist()
