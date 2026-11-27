@@ -1,0 +1,12 @@
+{
+  "name": "vvon-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VVON static website: complete A–Z interior & exterior solutions",
+  "scripts": {
+    "dev": "node serve.js",
+    "start": "node serve.js",
+    "build": "python build.py",
+    "build:dev": "python build.py && node serve.js"
+  }
+}

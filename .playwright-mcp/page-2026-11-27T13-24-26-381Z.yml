@@ -1,0 +1,317 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link "VVON home" [ref=f1e5] [cursor=pointer]:
+        - /url: /
+        - text: VVON
+      - button "Open menu" [ref=f1e6] [cursor=pointer]
+  - main [ref=f1e10]:
+    - region "Introduction" [ref=f1e11]:
+      - img "Modern two-storey villa with white walls, teak wood soffits and tropical landscaping" [ref=f1e13]
+      - generic [ref=f1e14]:
+        - generic [ref=f1e15]: Coimbatore · Since 2004
+        - heading "Complete A–Z Interior & Exterior Solutions" [level=1] [ref=f1e16]
+        - paragraph [ref=f1e17]: Transform Your Space into a Haven of Style and Comfort.
+        - paragraph [ref=f1e19]: From residential homes to commercial establishments, VVON delivers comprehensive interior and exterior solutions tailored to your vision. With over 21 years of experience, we combine creative thinking, innovative designs and quality execution to bring every space to life.
+        - generic [ref=f1e20]:
+          - link "Get a Quote" [ref=f1e21] [cursor=pointer]:
+            - /url: /get-a-quote
+            - text: Get a Quote
+            - generic [aria-hidden] [ref=f1e22]: →
+          - link "Explore Our Services" [ref=f1e23] [cursor=pointer]:
+            - /url: /services
+    - region "From first concept to final finish." [ref=f1e24]:
+      - generic [ref=f1e25]:
+        - generic [ref=f1e26]: Residential & Commercial
+        - heading "From first concept to final finish." [level=2] [ref=f1e27]
+        - paragraph [ref=f1e28]: Complete A–Z interior and exterior solutions for residential and commercial projects, planned, designed and executed by one experienced team.
+        - link "Get a Quote" [ref=f1e30] [cursor=pointer]:
+          - /url: /get-a-quote
+        - generic [ref=f1e32]:
+          - img "Front elevation of a modern residence with cantilevered slabs, wooden louvers and warm lighting" [ref=f1e33]
+          - generic: Concept render
+    - region "Company statistics" [ref=f1e34]:
+      - list "VVON at a glance" [ref=f1e36]:
+        - listitem [ref=f1e37]:
+          - generic [ref=f1e38]: 21+
+          - generic [ref=f1e39]: Years of Experience
+        - listitem [ref=f1e40]:
+          - generic [ref=f1e41]: "60"
+          - generic [ref=f1e42]: Projects Completed
+        - listitem [ref=f1e43]:
+          - generic [ref=f1e44]: "7"
+          - generic [ref=f1e45]: Ongoing Projects
+    - region "We Transform Spaces with Creativity, Innovation and Expertise." [ref=f1e46]:
+      - generic [ref=f1e47]:
+        - generic [ref=f1e48]:
+          - generic [ref=f1e49]: About our company
+          - heading "We Transform Spaces with Creativity, Innovation and Expertise." [level=2] [ref=f1e50]
+        - generic [ref=f1e51]:
+          - paragraph [ref=f1e52]: Since 2004, VVON has been transforming residential and commercial spaces through creative, innovative and functional design solutions.
+          - paragraph [ref=f1e53]: We understand that every space has a unique purpose and every client has a unique vision. We take pride in delivering comprehensive A–Z interior and exterior solutions, combining thoughtful design, quality workmanship and attention to detail.
+          - paragraph [ref=f1e54]: From homes to commercial establishments, we handle projects from concept to completion, creating spaces that bring together style, comfort and functionality.
+          - link "Read more about VVON" [ref=f1e55] [cursor=pointer]:
+            - /url: /about-us
+            - text: Read more about VVON
+            - generic [aria-hidden] [ref=f1e56]: →
+    - region "Complete Interior & Exterior Solutions for Every Space." [ref=f1e57]:
+      - generic [ref=f1e58]:
+        - generic [ref=f1e59]:
+          - generic [ref=f1e60]:
+            - generic [ref=f1e61]: Our services
+            - heading "Complete Interior & Exterior Solutions for Every Space." [level=2] [ref=f1e62]
+          - paragraph [ref=f1e63]: We provide end-to-end interior and exterior solutions for residential and commercial projects, transforming ideas into beautifully designed and functional spaces.
+        - generic [ref=f1e64]:
+          - link "Contemporary home living and dining room with walnut panelling and warm lighting Concept render Residential Residential Interior Solutions Complete home interiors, from living rooms and bedrooms to modular kitchens and home theatres. Comfortable, functional spaces that reflect your lifestyle. Learn more" [ref=f1e65] [cursor=pointer]:
+            - /url: /services#residential-interior
+            - generic [ref=f1e66]:
+              - img "Contemporary home living and dining room with walnut panelling and warm lighting" [ref=f1e67]
+              - generic: Concept render
+            - generic [ref=f1e68]:
+              - generic [ref=f1e69]: Residential
+              - heading "Residential Interior Solutions" [level=3] [ref=f1e70]
+              - paragraph [ref=f1e71]: Complete home interiors, from living rooms and bedrooms to modular kitchens and home theatres. Comfortable, functional spaces that reflect your lifestyle.
+              - generic [ref=f1e72]:
+                - text: Learn more
+                - generic [aria-hidden] [ref=f1e73]: →
+          - link "Modern residence front elevation with wooden louvers and stone cladding at dusk Concept render Residential Residential Exterior Solutions Front elevations, sit-outs and landscaped outdoor areas that combine curb appeal with everyday practicality. Learn more" [ref=f1e74] [cursor=pointer]:
+            - /url: /services#residential-exterior
+            - generic [ref=f1e75]:
+              - img "Modern residence front elevation with wooden louvers and stone cladding at dusk" [ref=f1e76]
+              - generic: Concept render
+            - generic [ref=f1e77]:
+              - generic [ref=f1e78]: Residential
+              - heading "Residential Exterior Solutions" [level=3] [ref=f1e79]
+              - paragraph [ref=f1e80]: Front elevations, sit-outs and landscaped outdoor areas that combine curb appeal with everyday practicality.
+              - generic [ref=f1e81]:
+                - text: Learn more
+                - generic [aria-hidden] [ref=f1e82]: →
+          - link "Modern office interior with wooden slatted ceiling and glass meeting room Concept render Commercial Commercial Interior Solutions Professional offices, showrooms and retail spaces planned around how your team and customers use them. Learn more" [ref=f1e83] [cursor=pointer]:
+            - /url: /services#commercial-interior
+            - generic [ref=f1e84]:
+              - img "Modern office interior with wooden slatted ceiling and glass meeting room" [ref=f1e85]
+              - generic: Concept render
+            - generic [ref=f1e86]:
+              - generic [ref=f1e87]: Commercial
+              - heading "Commercial Interior Solutions" [level=3] [ref=f1e88]
+              - paragraph [ref=f1e89]: Professional offices, showrooms and retail spaces planned around how your team and customers use them.
+              - generic [ref=f1e90]:
+                - text: Learn more
+                - generic [aria-hidden] [ref=f1e91]: →
+          - link "Modern commercial building facade with wooden fins and glass storefront Concept render Commercial Commercial Exterior Solutions Commercial façades and exteriors that present your business with confidence, balancing presence, durability and function. Learn more" [ref=f1e92] [cursor=pointer]:
+            - /url: /services#commercial-exterior
+            - generic [ref=f1e93]:
+              - img "Modern commercial building facade with wooden fins and glass storefront" [ref=f1e94]
+              - generic: Concept render
+            - generic [ref=f1e95]:
+              - generic [ref=f1e96]: Commercial
+              - heading "Commercial Exterior Solutions" [level=3] [ref=f1e97]
+              - paragraph [ref=f1e98]: Commercial façades and exteriors that present your business with confidence, balancing presence, durability and function.
+              - generic [ref=f1e99]:
+                - text: Learn more
+                - generic [aria-hidden] [ref=f1e100]: →
+        - generic [ref=f1e101]:
+          - generic [ref=f1e102]: "Specialised offerings:"
+          - link "Modular Kitchens" [ref=f1e103] [cursor=pointer]:
+            - /url: /services#modular-kitchen
+          - link "Home Theatre Setup" [ref=f1e104] [cursor=pointer]:
+            - /url: /services#home-theater-setup
+          - link "Front Elevation" [ref=f1e105] [cursor=pointer]:
+            - /url: /services#front-elevation
+          - link "Civil Construction" [ref=f1e106] [cursor=pointer]:
+            - /url: /services#civil-construction
+          - link "Civil Engineering" [ref=f1e107] [cursor=pointer]:
+            - /url: /services#civil-engineering
+          - link "Special Projects" [ref=f1e108] [cursor=pointer]:
+            - /url: /services#special-projects
+        - link "Explore Our Services" [ref=f1e110] [cursor=pointer]:
+          - /url: /services
+          - text: Explore Our Services
+          - generic [aria-hidden] [ref=f1e111]: →
+    - region "Homes and businesses, given equal care." [ref=f1e112]:
+      - generic [ref=f1e113]:
+        - generic [ref=f1e114]:
+          - generic [ref=f1e115]:
+            - generic [ref=f1e116]: Who we work with
+            - heading "Homes and businesses, given equal care." [level=2] [ref=f1e117]
+          - paragraph [ref=f1e118]: Whether it is a family home or a commercial establishment, we take the same complete, detail-led approach from concept to completion.
+        - generic [ref=f1e119]:
+          - article [ref=f1e120]:
+            - img "Warm contemporary living room interior" [ref=f1e121]
+            - generic: Concept render
+            - generic [ref=f1e122]:
+              - heading "Residential Projects" [level=3] [ref=f1e123]
+              - list [ref=f1e124]:
+                - listitem [ref=f1e125]: Complete home interior solutions
+                - listitem [ref=f1e126]: Complete home exterior solutions
+                - listitem [ref=f1e127]: Functional, comfortable living spaces
+                - listitem [ref=f1e128]: Personalised designs
+                - listitem [ref=f1e129]: Creative home transformations
+              - link "Discuss Your Project" [ref=f1e130] [cursor=pointer]:
+                - /url: /get-a-quote
+                - text: Discuss Your Project
+                - generic [aria-hidden] [ref=f1e131]: →
+          - article [ref=f1e132]:
+            - img "Bright modern commercial office interior" [ref=f1e133]
+            - generic: Concept render
+            - generic [ref=f1e134]:
+              - heading "Commercial Projects" [level=3] [ref=f1e135]
+              - list [ref=f1e136]:
+                - listitem [ref=f1e137]: Commercial interior solutions
+                - listitem [ref=f1e138]: Commercial exterior solutions
+                - listitem [ref=f1e139]: Professional business environments
+                - listitem [ref=f1e140]: Functional commercial spaces
+                - listitem [ref=f1e141]: Customised to business requirements
+              - link "Discuss Your Project" [ref=f1e142] [cursor=pointer]:
+                - /url: /get-a-quote
+                - text: Discuss Your Project
+                - generic [aria-hidden] [ref=f1e143]: →
+    - region "What Our Clients Say" [ref=f1e144]:
+      - generic [ref=f1e145]:
+        - generic [ref=f1e147]:
+          - generic [ref=f1e148]: Testimonials
+          - heading "What Our Clients Say" [level=2] [ref=f1e149]
+        - generic [ref=f1e150]:
+          - figure "Aru Mugam VVON client" [ref=f1e151]:
+            - generic [aria-hidden] [ref=f1e152]: “
+            - blockquote [ref=f1e153]:
+              - paragraph [ref=f1e154]: Working with VVON was a truly stress-free experience. From day one, they understood exactly what we needed and came up with smart, practical solutions that made a big difference. Their interior and exterior work was not only neat and stylish but also well thought out. What stood out most was their punctuality—they stuck to the promised timeline without compromising on quality. It’s rare to find a team that’s this committed, transparent, and easy to work with. We’re genuinely happy with the outcome and would gladly recommend them to others.
+            - generic [ref=f1e155]:
+              - generic [aria-hidden] [ref=f1e156]: A
+              - generic [ref=f1e157]:
+                - text: Aru Mugam
+                - generic [ref=f1e158]: VVON client
+          - figure "Prabhu B VVON client" [ref=f1e159]:
+            - generic [aria-hidden] [ref=f1e160]: “
+            - blockquote [ref=f1e161]:
+              - paragraph [ref=f1e162]: We are extremely satisfied with the services provided by VVON team. Their team showcased excellent professionalism, from the initial consultation to the final execution. Every aspect of the project—both interior and exterior—was handled with precision and attention to detail. What impressed us most was their commitment to timely delivery and their ability to provide practical, tailor-made solutions that perfectly matched our requirements. Highly recommended for anyone looking for quality construction and design services backed by reliability and innovation.
+            - generic [ref=f1e163]:
+              - generic [aria-hidden] [ref=f1e164]: P
+              - generic [ref=f1e165]:
+                - text: Prabhu B
+                - generic [ref=f1e166]: VVON client
+    - generic [ref=f1e169]:
+      - generic [ref=f1e170]: Our commitment
+      - heading "We Understand. We Design. We Transform." [level=2] [ref=f1e171]: We Understand. We Design.We Transform.
+      - paragraph [ref=f1e172]: We bring together creative ideas, innovative designs and expert execution to transform residential and commercial spaces into environments that reflect your lifestyle, personality and business needs.
+      - generic "Our values" [ref=f1e173]:
+        - generic [ref=f1e174]: Creativity
+        - generic [ref=f1e175]: Innovation
+        - generic [ref=f1e176]: Quality
+        - generic [ref=f1e177]: Functionality
+        - generic [ref=f1e178]: Comfort
+        - generic [ref=f1e179]: Customer Satisfaction
+      - generic [ref=f1e180]:
+        - link "Get a Quote" [ref=f1e181] [cursor=pointer]:
+          - /url: /get-a-quote
+          - text: Get a Quote
+          - generic [aria-hidden] [ref=f1e182]: →
+        - link "Explore Our Services" [ref=f1e183] [cursor=pointer]:
+          - /url: /services
+    - region "Discuss Your Project With Us" [ref=f1e184]:
+      - generic [ref=f1e185]:
+        - generic [ref=f1e186]:
+          - generic [ref=f1e187]: Enquiries
+          - heading "Discuss Your Project With Us" [level=2] [ref=f1e188]
+          - paragraph [ref=f1e189]: Share a few details about your residential or commercial project and our team will get in touch.
+          - list [ref=f1e190]:
+            - listitem [ref=f1e191]:
+              - generic [ref=f1e195]:
+                - heading "Phone" [level=3] [ref=f1e196]
+                - link "+91 91592 36999" [ref=f1e197] [cursor=pointer]:
+                  - /url: tel:+919159236999
+            - listitem [ref=f1e198]:
+              - generic [ref=f1e203]:
+                - heading "Head office" [level=3] [ref=f1e204]
+                - paragraph [ref=f1e205]: Keeranatham Road, Coimbatore – 641035
+                - link "All our locations" [ref=f1e206] [cursor=pointer]:
+                  - /url: /get-a-quote#locations
+                  - text: All our locations
+                  - generic [aria-hidden] [ref=f1e207]: →
+        - generic [ref=f1e209]:
+          - generic [ref=f1e210]:
+            - generic [ref=f1e211]:
+              - generic [ref=f1e212]: First name*
+              - textbox "First name" [ref=f1e213]:
+                - /placeholder: e.g. Priya
+            - generic [ref=f1e214]:
+              - generic [ref=f1e215]: Phone*
+              - textbox "Phone" [ref=f1e216]:
+                - /placeholder: e.g. 98422 10045
+            - generic [ref=f1e217]:
+              - generic [ref=f1e218]: Email (optional)
+              - textbox "Email (optional)" [ref=f1e219]:
+                - /placeholder: e.g. name@example.com
+          - textbox [aria-hidden] [ref=f1e220]
+          - button "Submit" [ref=f1e222] [cursor=pointer]:
+            - text: Submit
+            - generic [aria-hidden] [ref=f1e223]: →
+          - paragraph [ref=f1e224]: Fields marked * are required. We use your details only to respond to your enquiry.
+  - contentinfo [ref=f1e225]:
+    - generic [ref=f1e226]:
+      - generic [ref=f1e227]:
+        - generic [ref=f1e228]:
+          - link "VVON" [ref=f1e229] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e230]: Complete A–Z interior & exterior solutions for residential and commercial projects. Established 2004.
+        - navigation "Footer" [ref=f1e231]:
+          - heading "Explore" [level=2] [ref=f1e232]
+          - list [ref=f1e233]:
+            - listitem [ref=f1e234]:
+              - link "Home" [ref=f1e235] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f1e236]:
+              - link "Services" [ref=f1e237] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=f1e238]:
+              - link "About Us" [ref=f1e239] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f1e240]:
+              - link "Blogs" [ref=f1e241] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f1e242]:
+              - link "Contact Us" [ref=f1e243] [cursor=pointer]:
+                - /url: /get-a-quote
+        - generic [ref=f1e244]:
+          - heading "Contact" [level=2] [ref=f1e245]
+          - list [ref=f1e246]:
+            - listitem [ref=f1e247]:
+              - link "+91 91592 36999" [ref=f1e248] [cursor=pointer]:
+                - /url: tel:+919159236999
+            - listitem [ref=f1e249]:
+              - link "vvondm@gmail.com" [ref=f1e250] [cursor=pointer]:
+                - /url: mailto:vvondm@gmail.com
+        - generic [ref=f1e251]:
+          - heading "Socials" [level=2] [ref=f1e252]
+          - list [ref=f1e253]:
+            - listitem [ref=f1e254]:
+              - link "Facebook" [ref=f1e255] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61578301455535
+            - listitem [ref=f1e256]:
+              - link "Instagram" [ref=f1e257] [cursor=pointer]:
+                - /url: https://www.instagram.com/vvon_2004/
+        - generic [ref=f1e258]:
+          - heading "Inquiries" [level=2] [ref=f1e259]
+          - paragraph [ref=f1e260]: Ready to discuss your project?
+          - link "Get a Quote" [ref=f1e261] [cursor=pointer]:
+            - /url: /get-a-quote
+            - text: Get a Quote
+            - generic [aria-hidden] [ref=f1e262]: →
+      - generic "Our locations" [ref=f1e263]:
+        - generic [ref=f1e264]:
+          - heading "Head Office" [level=2] [ref=f1e265]
+          - generic [ref=f1e266]:
+            - strong [ref=f1e267]: VVON Head Office
+            - text: 7-126-A15, Sydney Sixer,Near Rainbow City,Keeranatham Road,Coimbatore, Tamil Nadu – 641035.
+        - generic [ref=f1e268]:
+          - heading "Warehouse" [level=2] [ref=f1e269]
+          - generic [ref=f1e270]:
+            - strong [ref=f1e271]: VVON Warehouse
+            - text: A1, Freshetarian Farm Land,Sundarapuri Town, 3rd Street,Chinnavedampatti PO,Coimbatore, Tamil Nadu – 641049.
+      - generic [ref=f1e272]:
+        - generic [ref=f1e273]: © 2026 VVON. All rights reserved.
+        - link "Back to top ↑" [ref=f1e274] [cursor=pointer]:
+          - /url: "#main"
+  - status

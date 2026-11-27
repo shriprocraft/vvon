@@ -1,0 +1,3 @@
+# Apache hosting
+Redirect 301 /blank /blog
+ErrorDocument 404 /404.html

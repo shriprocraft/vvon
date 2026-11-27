@@ -1,0 +1,324 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "VVON home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: VVON
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Home" [ref=e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e9]:
+          - link "Services" [ref=e10] [cursor=pointer]:
+            - /url: /services
+        - listitem [ref=e11]:
+          - link "About Us" [ref=e12] [cursor=pointer]:
+            - /url: /about-us
+        - listitem [ref=e13]:
+          - link "Blogs" [ref=e14] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=e15]:
+          - link "Contact Us" [ref=e16] [cursor=pointer]:
+            - /url: /get-a-quote
+        - listitem [ref=e17]:
+          - link "Get a Quote" [ref=e18] [cursor=pointer]:
+            - /url: /get-a-quote
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - generic [ref=e22]: Our services
+      - heading "Complete Interior & Exterior Solutions for Every Space." [level=1] [ref=e23]
+      - paragraph [ref=e24]: We provide end-to-end interior and exterior solutions for residential and commercial projects, transforming ideas into beautifully designed and functional spaces.
+      - navigation "Services on this page" [ref=e25]:
+        - link "Residential Interior Solutions" [ref=e26] [cursor=pointer]:
+          - /url: "#residential-interior"
+        - link "Residential Exterior Solutions" [ref=e27] [cursor=pointer]:
+          - /url: "#residential-exterior"
+        - link "Commercial Interior Solutions" [ref=e28] [cursor=pointer]:
+          - /url: "#commercial-interior"
+        - link "Commercial Exterior Solutions" [ref=e29] [cursor=pointer]:
+          - /url: "#commercial-exterior"
+        - link "Complete Home Interior & Exterior Works" [ref=e30] [cursor=pointer]:
+          - /url: "#complete-home"
+        - link "Complete Commercial Interior & Exterior Works" [ref=e31] [cursor=pointer]:
+          - /url: "#complete-commercial"
+        - link "Space Planning and Design" [ref=e32] [cursor=pointer]:
+          - /url: "#space-planning"
+        - link "Customised Design and Execution Solutions" [ref=e33] [cursor=pointer]:
+          - /url: "#customised-solutions"
+    - region "Interior and exterior solutions" [ref=e34]:
+      - generic [ref=e35]:
+        - article [ref=e36]:
+          - generic [ref=e38]:
+            - img "Contemporary home interior with walnut panelling, dining area and warm lighting" [ref=e39]
+            - generic: Concept render
+          - generic [ref=e40]:
+            - generic [ref=e41]: 01 · Residential
+            - heading "Residential Interior Solutions" [level=2] [ref=e42]
+            - paragraph [ref=e43]: We design and execute complete home interiors that are comfortable, functional and personal to the way you live.
+            - paragraph [ref=e44]: From living rooms, bedrooms and wardrobes to kitchens and entertainment spaces, we plan every room around your lifestyle and guide the work from concept to the final finishing touches.
+            - generic [ref=e45]:
+              - generic [ref=e46]: "Includes:"
+              - link "Interior Designing" [ref=e47] [cursor=pointer]:
+                - /url: "#interior-designing"
+              - link "Modular Kitchen" [ref=e48] [cursor=pointer]:
+                - /url: "#modular-kitchen"
+              - link "Home Theater Setup" [ref=e49] [cursor=pointer]:
+                - /url: "#home-theater-setup"
+            - link "Get a Quote" [ref=e51] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e52]: →
+        - article [ref=e53]:
+          - generic [ref=e55]:
+            - img "Modern residence front elevation with wooden louvers and stone cladding at dusk" [ref=e56]
+            - generic: Concept render
+          - generic [ref=e57]:
+            - generic [ref=e58]: 02 · Residential
+            - heading "Residential Exterior Solutions" [level=2] [ref=e59]
+            - paragraph [ref=e60]: We create home exteriors that combine curb appeal with everyday practicality.
+            - paragraph [ref=e61]: Our residential exterior work covers front elevations, sit-outs, outdoor living areas and landscaping, designed to complement the architecture of your home and suit daily use.
+            - generic [ref=e62]:
+              - generic [ref=e63]: "Includes:"
+              - link "Exterior Designing" [ref=e64] [cursor=pointer]:
+                - /url: "#exterior-designing"
+              - link "Front Elevation" [ref=e65] [cursor=pointer]:
+                - /url: "#front-elevation"
+            - link "Get a Quote" [ref=e67] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e68]: →
+        - article [ref=e69]:
+          - generic [ref=e71]:
+            - img "Modern office interior with wooden slatted ceiling and glass meeting room" [ref=e72]
+            - generic: Concept render
+          - generic [ref=e73]:
+            - generic [ref=e74]: 03 · Commercial
+            - heading "Commercial Interior Solutions" [level=2] [ref=e75]
+            - paragraph [ref=e76]: We deliver professional interiors for offices, showrooms, retail outlets and other commercial establishments.
+            - paragraph [ref=e77]: We plan each space around how your team works and how your customers move through it, creating functional business environments that reflect your brand.
+            - generic [ref=e78]:
+              - generic [ref=e79]: "Includes:"
+              - link "Interior Designing" [ref=e80] [cursor=pointer]:
+                - /url: "#interior-designing"
+              - link "Special Projects" [ref=e81] [cursor=pointer]:
+                - /url: "#special-projects"
+            - link "Get a Quote" [ref=e83] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e84]: →
+        - article [ref=e85]:
+          - generic [ref=e87]:
+            - img "Modern commercial building facade with wooden fins and glass storefront" [ref=e88]
+            - generic: Concept render
+          - generic [ref=e89]:
+            - generic [ref=e90]: 04 · Commercial
+            - heading "Commercial Exterior Solutions" [level=2] [ref=e91]
+            - paragraph [ref=e92]: We design commercial façades and exteriors that present your business with confidence.
+            - paragraph [ref=e93]: Our commercial exterior solutions balance visual presence, durability and function, giving your premises a professional first impression.
+            - generic [ref=e94]:
+              - generic [ref=e95]: "Includes:"
+              - link "Exterior Designing" [ref=e96] [cursor=pointer]:
+                - /url: "#exterior-designing"
+              - link "Front Elevation" [ref=e97] [cursor=pointer]:
+                - /url: "#front-elevation"
+            - link "Get a Quote" [ref=e99] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e100]: →
+        - article [ref=e101]:
+          - generic [ref=e103]:
+            - img "Modern two-storey villa with white walls, teak wood soffits and tropical landscaping" [ref=e104]
+            - generic: Concept render
+          - generic [ref=e105]:
+            - generic [ref=e106]: 05 · Residential
+            - heading "Complete Home Interior & Exterior Works" [level=2] [ref=e107]
+            - paragraph [ref=e108]: We take complete responsibility for your home, inside and out, from planning and construction to interiors and exteriors.
+            - paragraph [ref=e109]: With one experienced team managing every stage, your home is designed and executed as a single, coordinated project, with consistent quality and attention to detail throughout.
+            - generic [ref=e110]:
+              - generic [ref=e111]: "Includes:"
+              - link "Civil Construction" [ref=e112] [cursor=pointer]:
+                - /url: "#civil-construction"
+              - link "Civil Engineering" [ref=e113] [cursor=pointer]:
+                - /url: "#civil-engineering"
+              - link "Interior Designing" [ref=e114] [cursor=pointer]:
+                - /url: "#interior-designing"
+              - link "Exterior Designing" [ref=e115] [cursor=pointer]:
+                - /url: "#exterior-designing"
+            - link "Get a Quote" [ref=e117] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e118]: →
+        - article [ref=e119]:
+          - img "White modern building exterior with wooden window screens against a blue sky" [ref=e122]
+          - generic [ref=e123]:
+            - generic [ref=e124]: 06 · Commercial
+            - heading "Complete Commercial Interior & Exterior Works" [level=2] [ref=e125]
+            - paragraph [ref=e126]: We handle complete commercial projects, bringing construction, interiors and exteriors together under one team.
+            - paragraph [ref=e127]: We plan each project around your business requirements and coordinate every stage so that design intent, quality and timelines are maintained from start to finish.
+            - generic [ref=e128]:
+              - generic [ref=e129]: "Includes:"
+              - link "Civil Construction" [ref=e130] [cursor=pointer]:
+                - /url: "#civil-construction"
+              - link "Civil Engineering" [ref=e131] [cursor=pointer]:
+                - /url: "#civil-engineering"
+              - link "Interior Designing" [ref=e132] [cursor=pointer]:
+                - /url: "#interior-designing"
+              - link "Exterior Designing" [ref=e133] [cursor=pointer]:
+                - /url: "#exterior-designing"
+            - link "Get a Quote" [ref=e135] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e136]: →
+        - article [ref=e137]:
+          - img "Serene bedroom interior with natural textures and garden view" [ref=e140]
+          - generic [ref=e141]:
+            - generic [ref=e142]: 07 · Residential & Commercial
+            - heading "Space Planning and Design" [level=2] [ref=e143]
+            - paragraph [ref=e144]: We plan spaces that work as well as they look.
+            - paragraph [ref=e145]: Through careful space planning, we organise layouts, circulation, storage and lighting so that every residential and commercial space makes the best use of the available area.
+            - generic [ref=e146]:
+              - generic [ref=e147]: "Includes:"
+              - link "Interior Designing" [ref=e148] [cursor=pointer]:
+                - /url: "#interior-designing"
+              - link "Civil Engineering" [ref=e149] [cursor=pointer]:
+                - /url: "#civil-engineering"
+            - link "Get a Quote" [ref=e151] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e152]: →
+        - article [ref=e153]:
+          - img "Custom wooden entryway unit with built-in seating, shelving and concealed lighting" [ref=e156]
+          - generic [ref=e157]:
+            - generic [ref=e158]: 08 · Residential & Commercial
+            - heading "Customised Design and Execution Solutions" [level=2] [ref=e159]
+            - paragraph [ref=e160]: We take on customised projects for clients who need a solution designed specifically for them.
+            - paragraph [ref=e161]: Whether it is a renovation, a redesign or a one-of-a-kind feature, we take your ideas and turn them into well-crafted spaces tailored to your requirements.
+            - generic [ref=e162]:
+              - generic [ref=e163]: "Includes:"
+              - link "Special Projects" [ref=e164] [cursor=pointer]:
+                - /url: "#special-projects"
+            - link "Get a Quote" [ref=e166] [cursor=pointer]:
+              - /url: /get-a-quote
+              - text: Get a Quote
+              - generic [aria-hidden] [ref=e167]: →
+    - region "Specialised Works Within Our A–Z Solutions." [ref=e168]:
+      - generic [ref=e169]:
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - generic [ref=e172]: Specialised offerings
+            - heading "Specialised Works Within Our A–Z Solutions." [level=2] [ref=e173]
+          - paragraph [ref=e174]: Our interior and exterior solutions bring together the specialised works each project needs. These offerings are available as part of a complete project or individually.
+        - generic [ref=e175]:
+          - article [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e178]: Residential · Commercial
+              - heading "Interior Designing" [level=3] [ref=e179]
+              - paragraph [ref=e180]: We create thoughtfully designed residential and commercial interiors that combine aesthetics, comfort and functionality.
+              - paragraph [ref=e181]: From living rooms, bedrooms and wardrobes to offices and showrooms, we plan every element around how the space will be used, then guide you through each stage from concept to the final finishing touches.
+          - article [ref=e182]:
+            - generic [ref=e183]:
+              - generic [ref=e184]: Residential · Commercial
+              - heading "Exterior Designing" [level=3] [ref=e185]
+              - paragraph [ref=e186]: We develop creative exterior design solutions that enhance the appearance, usability and character of residential and commercial properties.
+              - paragraph [ref=e187]: Our exterior work includes sit-outs, outdoor living areas, landscaping and façade treatments that complement the building and suit everyday use.
+          - article [ref=e188]:
+            - generic [ref=e189]:
+              - generic [ref=e190]: Residential · Commercial
+              - heading "Front Elevation" [level=3] [ref=e191]
+              - paragraph [ref=e192]: We design distinctive building elevations that reflect architectural creativity, functionality and individual preferences.
+              - paragraph [ref=e193]: We understand that the front elevation creates the first impression, so we balance proportion, materials and detailing to give every building a façade with lasting appeal.
+          - article [ref=e194]:
+            - generic [ref=e195]:
+              - generic [ref=e196]: Residential · Commercial
+              - heading "Civil Construction" [level=3] [ref=e197]
+              - paragraph [ref=e198]: We provide construction solutions with a focus on quality workmanship, practical planning and reliable execution.
+              - paragraph [ref=e199]: From the structure to the finishing stages, our team coordinates every step so that design intent, quality and timelines are maintained throughout the project.
+          - article [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: Residential · Commercial
+              - heading "Special Projects" [level=3] [ref=e203]
+              - paragraph [ref=e204]: We take on customised residential and commercial projects, delivering creative solutions based on individual requirements.
+              - paragraph [ref=e205]: Whether it is a renovation, a redesign or a one-of-a-kind feature, we take your ideas and turn them into well-crafted spaces tailored to your taste.
+          - article [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e208]: Residential · Commercial
+              - heading "Civil Engineering" [level=3] [ref=e209]
+              - paragraph [ref=e210]: We combine engineering expertise and practical planning to deliver functional and well-executed building solutions.
+              - paragraph [ref=e211]: Our engineering input ensures that every space we design is structurally sound, practical to build and suited to its long-term use.
+          - article [ref=e212]:
+            - generic [ref=e213]:
+              - generic [ref=e214]: Residential
+              - heading "Home Theater Setup" [level=3] [ref=e215]
+              - paragraph [ref=e216]: We create customised home entertainment environments with thoughtful interior planning, comfort and functional design.
+              - paragraph [ref=e217]: From seating layout and acoustic treatment to lighting and finishes, we design home theatres that deliver an immersive experience and fit seamlessly into your home.
+          - article [ref=e218]:
+            - generic [ref=e219]:
+              - generic [ref=e220]: Residential · Commercial
+              - heading "Modular Kitchen" [level=3] [ref=e221]
+              - paragraph [ref=e222]: We design practical and stylish modular kitchens tailored to available space, storage requirements and customer preferences.
+              - paragraph [ref=e223]: Each module is customisable, from cabinet layouts and finishes to countertops and appliances, so your kitchen works efficiently and looks the way you want.
+    - generic [ref=e226]:
+      - generic [ref=e227]: Start a project
+      - heading "Have a Residential or Commercial Project in Mind?" [level=2] [ref=e228]
+      - paragraph [ref=e229]: Tell us about your space and requirements. We will help you plan the right combination of design and execution, from a single room to a complete building.
+      - generic [ref=e230]:
+        - link "Discuss Your Project" [ref=e231] [cursor=pointer]:
+          - /url: /get-a-quote
+          - text: Discuss Your Project
+          - generic [aria-hidden] [ref=e232]: →
+        - link "Contact Our Team" [ref=e233] [cursor=pointer]:
+          - /url: /get-a-quote#contact
+  - contentinfo [ref=e234]:
+    - generic [ref=e235]:
+      - generic [ref=e236]:
+        - generic [ref=e237]:
+          - link "VVON" [ref=e238] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e239]: Complete A–Z interior & exterior solutions for residential and commercial projects. Established 2004.
+        - navigation "Footer" [ref=e240]:
+          - heading "Explore" [level=2] [ref=e241]
+          - list [ref=e242]:
+            - listitem [ref=e243]:
+              - link "Home" [ref=e244] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e245]:
+              - link "Services" [ref=e246] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=e247]:
+              - link "About Us" [ref=e248] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e249]:
+              - link "Blogs" [ref=e250] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e251]:
+              - link "Contact Us" [ref=e252] [cursor=pointer]:
+                - /url: /get-a-quote
+        - generic [ref=e253]:
+          - heading "Head Office" [level=2] [ref=e254]
+          - generic [ref=e255]: A1, Freshetarian farm land,Sundarapuri town 3rd Street,Chinnavedampatti POCoimbatore – 641049
+          - paragraph [ref=e256]:
+            - link "+91 91592 36999" [ref=e257] [cursor=pointer]:
+              - /url: tel:+919159236999
+        - generic [ref=e258]:
+          - heading "Socials" [level=2] [ref=e259]
+          - list [ref=e260]:
+            - listitem [ref=e261]:
+              - link "Facebook" [ref=e262] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61578301455535
+            - listitem [ref=e263]:
+              - link "Instagram" [ref=e264] [cursor=pointer]:
+                - /url: https://www.instagram.com/vvon_2004/
+        - generic [ref=e265]:
+          - heading "Inquiries" [level=2] [ref=e266]
+          - paragraph [ref=e267]: Ready to discuss your project?
+          - link "Get a Quote" [ref=e268] [cursor=pointer]:
+            - /url: /get-a-quote
+            - text: Get a Quote
+            - generic [aria-hidden] [ref=e269]: →
+      - generic [ref=e270]:
+        - generic [ref=e271]: © 2026 VVON. All rights reserved.
+        - link "Back to top ↑" [ref=e272] [cursor=pointer]:
+          - /url: "#main"
+  - status

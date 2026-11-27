@@ -1,0 +1,3 @@
+# Netlify / Cloudflare Pages
+/blank        /blog   301
+/blank/       /blog   301
