@@ -8,7 +8,7 @@
 **How to use:** Each block shows the **CURRENT** text on the live site and the **NEW** text to paste into the same element in the Wix Studio editor. Layout, design, images, forms and links stay as they are unless a note says otherwise. Notes marked **[EDITOR]** need a small change in the editor (for example, duplicating a counter or button).
 
 **Brand facts used throughout (do not vary):**
-Established 2004 · 21+ Years of Experience · 60 Projects Completed · 7 Ongoing Projects
+Established 2004 · 21+ Years of Experience · 300+ Projects Completed · 7 Ongoing Projects
 
 ---
 
@@ -41,7 +41,7 @@ Head office address, phone number and social links: **no change.**
 | Field | New |
 |---|---|
 | Page title | Interior & Exterior Designers in Coimbatore \| VVON — Since 2004 |
-| Meta description | VVON delivers complete A–Z interior and exterior solutions for residential and commercial projects in Coimbatore. 21+ years of experience and 60 projects completed. Get a quote. |
+| Meta description | VVON delivers complete A–Z interior and exterior solutions for residential and commercial projects in Coimbatore. 21+ years of experience and 300+ projects completed. Get a quote. |
 
 *Current meta description says "49+ projects" and "Coimbatore's most trusted". Both are removed: the figure is out of date and the claim is unverifiable.*
 
@@ -77,9 +77,9 @@ Head office address, phone number and social links: **no change.**
 |---|---|
 | *(not shown)* | **21+** — Years of Experience |
 | 7 — In-Progress Sites | **7** — Ongoing Projects |
-| 49 — Projects Completed | **60** — Projects Completed |
+| 49 — Projects Completed | **300+** — Projects Completed |
 
-**[EDITOR]** Only two counters exist today. Duplicate one to add "21+ Years of Experience" as the first counter. If the number is an animated counter widget, set the end value to 21 and add a "+" suffix. Check the **mobile breakpoint** separately: Wix Studio can hold different values per breakpoint, so confirm it shows 21+ / 60 / 7 there too.
+**[EDITOR]** Only two counters exist today. Duplicate one to add "21+ Years of Experience" as the first counter. If the number is an animated counter widget, set the end value to 21 and add a "+" suffix. Check the **mobile breakpoint** separately: Wix Studio can hold different values per breakpoint, so confirm it shows 21+ / 300+ / 7 there too.
 
 ### 1.6 Services preview (homepage)
 | Element | Current | New |
@@ -179,14 +179,14 @@ This keeps the existing specialities visible (and searchable) within the broader
 | Field | New |
 |---|---|
 | Page title | About VVON \| Interior & Exterior Solutions Since 2004 |
-| Meta description | Established in 2004, VVON delivers complete A–Z interior and exterior solutions for residential and commercial projects, with 21+ years of experience and 60 projects completed. |
+| Meta description | Established in 2004, VVON delivers complete A–Z interior and exterior solutions for residential and commercial projects, with 21+ years of experience and 300+ projects completed. |
 
 ### 3.2 Hero
 | Element | Current | New |
 |---|---|---|
 | Eyebrow | ABOUT US | ABOUT US *(no change)* |
 | Heading | We Build For / People | **We Build Spaces / That Inspire.** *(keep the two-line break)* |
-| Intro | Welcome to VVON, your one-stop solution for all your interior designing needs… | VVON is a professional interior and exterior solutions company established in 2004, delivering comprehensive design and execution services for residential and commercial projects.<br><br>With over 21 years of experience and 60 successfully completed projects, we understand the importance of combining aesthetics, functionality and quality in every project.<br><br>We take pride in understanding our clients' requirements and transforming their ideas into thoughtfully designed spaces. Our approach focuses on creativity, innovation, attention to detail and customer satisfaction. |
+| Intro | Welcome to VVON, your one-stop solution for all your interior designing needs… | VVON is a professional interior and exterior solutions company established in 2004, delivering comprehensive design and execution services for residential and commercial projects.<br><br>With over 21 years of experience and 300+ successfully completed projects, we understand the importance of combining aesthetics, functionality and quality in every project.<br><br>We take pride in understanding our clients' requirements and transforming their ideas into thoughtfully designed spaces. Our approach focuses on creativity, innovation, attention to detail and customer satisfaction. |
 
 ### 3.3 Block currently titled "OUR SERVICES" → **OUR VISION**
 | Element | New |
@@ -215,7 +215,7 @@ This keeps the existing specialities visible (and searchable) within the broader
 | Text | Step into the world of VVON, where building your future through interior design becomes a reality… | To deliver comprehensive A–Z interior and exterior solutions through creative designs, quality workmanship and reliable project execution while ensuring every client's vision becomes a reality. |
 
 ### 3.7 Stats strip *(optional; add if space allows, by duplicating the homepage counters)*
-21+ Years of Experience · 60 Projects Completed · 7 Ongoing Projects
+21+ Years of Experience · 300+ Projects Completed · 7 Ongoing Projects
 
 ---
 
@@ -266,7 +266,7 @@ Both articles are already written in neutral, non-first-person language, so the 
 | # | Page | Location | Current | Fix |
 |---|---|---|---|---|
 | 1 | Home | Hero subheading | "49 completed projects" | Replaced (1.2) |
-| 2 | Home | Counter | 49 Projects Completed | **60** (1.5) |
+| 2 | Home | Counter | 49 Projects Completed | **300+** (1.5) |
 | 3 | Home | Meta / OG description | "49+ projects" | Replaced (1.1) |
 | 4 | Home | Hero subheading | "Interiors, Exteriors, Modular Kitchens & Civil Construction" | Replaced with A–Z positioning (1.2) |
 | 5 | Home | About text | "I understand… I take pride…" | We / Our (1.4) |
@@ -286,7 +286,7 @@ Not found anywhere on the live site, so no action needed: "69 projects", the old
 
 ## 7. Items for the Client to Verify (not changed)
 
-1. **Two different phone numbers.** The footer shows **+91 91592 36999** and the Get a Quote page shows **98422 10045**. Confirm whether both are active and which one should be primary.
+1. **Phone numbers (resolved).** Official numbers: **+91 95142 51222** and **+91 80988 22220**. Use both everywhere.
 2. **Office hours.** The site lists Monday–Friday, 9 AM–6 PM. Confirm whether Saturday should be included.
 3. **Address on the Get a Quote page** shows only "CHINNAVEDAMPATTI". Consider using the full head-office address from the footer.
 4. **Duplicate blog pages.** Both `/blog` and `/blank` list the same posts. Keep both URLs live (no deletion without a redirect). A later clean-up could redirect `/blank` → `/blog` (Wix: SEO → URL Redirect Manager).
@@ -298,7 +298,7 @@ Not found anywhere on the live site, so no action needed: "69 projects", the old
 ## 8. Post-Update QA Checklist
 
 - [ ] Every page: no "I / my / me" remaining (search each page in the editor)
-- [ ] Stats read **21+ / 60 / 7** on desktop, tablet and mobile
+- [ ] Stats read **21+ / 300+ / 7** on desktop, tablet and mobile
 - [ ] Hero: GET A QUOTE → /get-a-quote; EXPLORE OUR SERVICES → /services
 - [ ] Homepage "EXPLORE OUR SERVICES" (formerly ALL SERVICES) → /services
 - [ ] READ MORE → /about-us

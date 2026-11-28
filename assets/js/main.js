@@ -131,7 +131,7 @@
       var d = v.replace(/[\s()+-]/g, "");
       if (d.length === 12 && d.indexOf("91") === 0) d = d.slice(2);       // +91 country code
       else if (d.length === 11 && d.charAt(0) === "0") d = d.slice(1);    // leading trunk 0
-      if (!/^[6-9]\d{9}$/.test(d)) return "Enter a valid 10-digit mobile number, e.g. 98422 10045.";
+      if (!/^[6-9]\d{9}$/.test(d)) return "Enter a valid 10-digit mobile number, e.g. 98765 43210.";
       return "";
     },
     email: function (v, label, required) {
@@ -209,7 +209,7 @@
           fields.forEach(function (f) { fieldError(f, ""); });
           toast("success", "Thank you, " + (data.first_name || "there") + "! Your enquiry has been sent. Our team will get back to you shortly.");
         }).catch(function () {
-          toast("error", "We couldn't send your enquiry just now. Please try again, or call us on +91 91592 36999.");
+          toast("error", "We couldn't send your enquiry just now. Please try again, or call us on +91 95142 51222 or +91 80988 22220.");
         }).then(done);
       } else {
         var lines = [

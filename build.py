@@ -19,12 +19,15 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://www.vvon.in"
 SITE_NAME = "VVON"
 IMG_DIR = os.path.join(ROOT, "assets", "img")
-ASSET_VER = "7"
+ASSET_VER = "8"
 
-PHONE_HQ = "+91 91592 36999"
-PHONE_HQ_TEL = "+919159236999"
-PHONE_QUOTE = "98422 10045"
-PHONE_QUOTE_TEL = "+919842210045"
+# Official contact numbers (display, tel: link).
+PHONES = [("+91 95142 51222", "+919514251222"), ("+91 80988 22220", "+918098822220")]
+PHONE_HQ, PHONE_HQ_TEL = PHONES[0]
+
+
+def phone_links(sep="<br>"):
+    return sep.join(f'<a href="tel:{tel}">{disp}</a>' for disp, tel in PHONES)
 EMAIL = "vvondm@gmail.com"
 # Locations. Keep each address under its own heading; never merge or swap them.
 # HOUSE ADDRESS: paste the client's house address lines here. While the list is
@@ -135,6 +138,7 @@ def header(active, overlay=False):
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
       {links}
+      <li class="nav-phone"><a href="tel:{PHONE_HQ_TEL}" aria-label="Call VVON on {PHONE_HQ}">{PHONE_HQ}</a></li>
       <li><a class="btn nav-cta" href="/get-a-quote">Get a Quote</a></li>
     </ul>
   </div>
@@ -146,7 +150,7 @@ FOOTER = f'''<footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="brand" href="/">VVON</a>
-        <p>Complete A&ndash;Z interior &amp; exterior solutions for residential and commercial projects. Established 2004.</p>
+        <p>Complete A&ndash;Z interior &amp; exterior solutions for residential and commercial projects in Coimbatore. Established 2004.</p>
       </div>
       <nav class="footer-col" aria-label="Footer">
         <h2>Explore</h2>
@@ -161,7 +165,7 @@ FOOTER = f'''<footer class="site-footer">
       <div class="footer-col">
         <h2>Contact</h2>
         <ul>
-          <li><a href="tel:{PHONE_HQ_TEL}">{PHONE_HQ}</a></li>
+          {"".join(f'<li><a href="tel:{tel}">{disp}</a></li>' for disp, tel in PHONES)}
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
         </ul>
       </div>
@@ -197,9 +201,11 @@ ORG_LD = {
             "@id": f"{SITE}/#business",
             "name": SITE_NAME,
             "url": SITE,
-            "description": "Complete A–Z interior and exterior solutions for residential and commercial projects.",
+            "description": "Complete A–Z interior and exterior solutions for residential and commercial projects in Coimbatore.",
             "foundingDate": "2004",
             "telephone": PHONE_HQ_TEL,
+            "contactPoint": [{"@type": "ContactPoint", "telephone": tel, "contactType": "customer service",
+                              "areaServed": "IN", "availableLanguage": ["en", "ta"]} for _, tel in PHONES],
             "email": EMAIL,
             "image": f"{SITE}/assets/img/hero-villa-1600.webp",
             "address": {
@@ -263,7 +269,7 @@ def page(path, title, description, body, active, overlay=False, og_image="hero-v
 # ---------------------------------------------------------------- shared blocks
 STATS = '''<div class="stats reveal" role="list" aria-label="VVON at a glance">
   <div class="stat" role="listitem"><div class="stat__num" data-count="21" data-suffix="+">21+</div><div class="stat__label">Years of Experience</div></div>
-  <div class="stat" role="listitem"><div class="stat__num" data-count="60">60</div><div class="stat__label">Projects Completed</div></div>
+  <div class="stat" role="listitem"><div class="stat__num" data-count="300" data-suffix="+">300+</div><div class="stat__label">Projects Completed</div></div>
   <div class="stat" role="listitem"><div class="stat__num" data-count="7">7</div><div class="stat__label">Ongoing Projects</div></div>
 </div>'''
 
@@ -296,7 +302,7 @@ VALUES_BAND = f'''<section class="section--tight">
     <div class="band reveal">
       <span class="eyebrow" style="color:rgba(255,255,255,.6)">Our commitment</span>
       <h2 class="h2">We Understand. We Design.<br>We Transform.</h2>
-      <p class="lead measure">We bring together creative ideas, innovative designs and expert execution to transform residential and commercial spaces into environments that reflect your lifestyle, personality and business needs.</p>
+      <p class="lead measure">Creative ideas, innovative designs and expert execution for spaces that reflect your lifestyle and business needs.</p>
       <div class="values" aria-label="Our values"><span>Creativity</span><span>Innovation</span><span>Quality</span><span>Functionality</span><span>Comfort</span><span>Customer Satisfaction</span></div>
       <div class="btn-row"><a class="btn btn--light" href="/get-a-quote">Get a Quote {ARROW}</a><a class="btn btn--ghost-light" href="/services">Explore Our Services</a></div>
     </div>
@@ -319,7 +325,7 @@ def enquiry_form(kind, fid, submit_label, last_name=False):
     rows = [field("first_name", "First name", "name", placeholder="e.g. Priya", auto="given-name")]
     if last_name:
         rows.append(field("last_name", "Last name", "name", placeholder="e.g. Raman", auto="family-name"))
-    rows.append(field("phone", "Phone", "phone", ftype="tel", placeholder="e.g. 98422 10045", auto="tel", inputmode="tel"))
+    rows.append(field("phone", "Phone", "phone", ftype="tel", placeholder="e.g. 98765 43210", auto="tel", inputmode="tel"))
     rows.append(field("email", "Email", "email", ftype="email", required=False, placeholder="e.g. name@example.com", auto="email",
                       full=not last_name))
     if last_name:
@@ -354,16 +360,16 @@ def enquiry_form(kind, fid, submit_label, last_name=False):
 # ---------------------------------------------------------------- HOME
 HOME_CARDS = [
     ("residential-interior", "Residential", "Residential Interior Solutions",
-     "Complete home interiors, from living rooms and bedrooms to modular kitchens and home theatres. Comfortable, functional spaces that reflect your lifestyle.",
+     "Complete home interiors, from living rooms and bedrooms to modular kitchens and home theatres.",
      "/services#residential-interior", "Contemporary home living and dining room with walnut panelling and warm lighting"),
     ("front-elevation", "Residential", "Residential Exterior Solutions",
-     "Front elevations, sit-outs and landscaped outdoor areas that combine curb appeal with everyday practicality.",
+     "Front elevations, sit-outs and outdoor areas that combine curb appeal with practicality.",
      "/services#residential-exterior", "Modern residence front elevation with wooden louvers and stone cladding at dusk"),
     ("commercial-interior", "Commercial", "Commercial Interior Solutions",
-     "Professional offices, showrooms and retail spaces planned around how your team and customers use them.",
+     "Offices, showrooms and retail spaces planned around your team and customers.",
      "/services#commercial-interior", "Modern office interior with wooden slatted ceiling and glass meeting room"),
     ("commercial-exterior", "Commercial", "Commercial Exterior Solutions",
-     "Commercial façades and exteriors that present your business with confidence, balancing presence, durability and function.",
+     "Durable commercial façades and exteriors that present your business with confidence.",
      "/services#commercial-exterior", "Modern commercial building facade with wooden fins and glass storefront"),
 ]
 
@@ -379,10 +385,10 @@ def home():
   <div class="hero__media">{img("hero-villa", "Modern two-storey villa with white walls, teak wood soffits and tropical landscaping", eager=True, tag=False)}</div>
   <div class="container hero__inner">
     <span class="hero__kicker">Coimbatore &middot; Since 2004</span>
-    <h1 class="display">Complete <span class="nowrap">A&ndash;Z</span> Interior &amp; Exterior Solutions</h1>
+    <h1 class="display">Complete Interior &amp; Exterior Solutions</h1>
     <p class="hero__sub">Transform Your Space into a Haven of Style and Comfort.</p>
     <div class="hero__desc">
-      <p>From residential homes to commercial establishments, VVON delivers comprehensive interior and exterior solutions tailored to your vision. With over 21 years of experience, we combine creative thinking, innovative designs and quality execution to bring every space to life.</p>
+      <p>Creative, innovative interior and exterior solutions for residential and commercial spaces in Coimbatore.</p>
     </div>
     <div class="btn-row">
       <a class="btn btn--light" href="/get-a-quote">Get a Quote {ARROW}</a>
@@ -395,7 +401,7 @@ def home():
   <div class="container">
     <span class="eyebrow reveal">Residential &amp; Commercial</span>
     <h2 class="h2 reveal" id="s-head">From first concept to final finish.</h2>
-    <p class="lead reveal">Complete A&ndash;Z interior and exterior solutions for residential and commercial projects, planned, designed and executed by one experienced team.</p>
+    <p class="lead reveal">Complete A&ndash;Z interior and exterior solutions for residential and commercial projects in Coimbatore, planned, designed and executed by one experienced team.</p>
     <div class="btn-row center reveal"><a class="btn" href="/get-a-quote">Get a Quote</a></div>
     <div class="statement__media reveal">
       <div class="figure figure--wide">{img("front-elevation", "Front elevation of a modern residence with cantilevered slabs, wooden louvers and warm lighting", "100vw")}</div>
@@ -414,9 +420,8 @@ def home():
       <h2 class="h2" id="about-head">We Transform Spaces with Creativity, Innovation and Expertise.</h2>
     </div>
     <div class="prose reveal reveal-d1">
-      <p>Since 2004, VVON has been transforming residential and commercial spaces through creative, innovative and functional design solutions.</p>
-      <p>We understand that every space has a unique purpose and every client has a unique vision. We take pride in delivering comprehensive A&ndash;Z interior and exterior solutions, combining thoughtful design, quality workmanship and attention to detail.</p>
-      <p>From homes to commercial establishments, we handle projects from concept to completion, creating spaces that bring together style, comfort and functionality.</p>
+      <p>Since 2004, we have transformed homes and commercial spaces across Coimbatore with creative, functional design. With 300+ projects completed, we understand that every space has its own purpose.</p>
+      <p>We handle each project from concept to completion, combining thoughtful design, quality workmanship and attention to detail.</p>
       <a class="link-arrow" href="/about-us">Read more about VVON {ARROW}</a>
     </div>
   </div>
@@ -426,7 +431,7 @@ def home():
   <div class="container">
     <div class="section-head reveal">
       <div><span class="eyebrow">Our services</span><h2 class="h2" id="svc-head">Complete Interior &amp; Exterior Solutions for Every Space.</h2></div>
-      <p class="muted">We provide end-to-end interior and exterior solutions for residential and commercial projects, transforming ideas into beautifully designed and functional spaces.</p>
+      <p class="muted">End-to-end interior and exterior solutions for homes and businesses in Coimbatore.</p>
     </div>
     <div class="cards cards--4">{cards}</div>
     <div class="offerings reveal">
@@ -446,7 +451,7 @@ def home():
   <div class="container">
     <div class="section-head reveal">
       <div><span class="eyebrow">Who we work with</span><h2 class="h2" id="seg-head">Homes and businesses, given equal care.</h2></div>
-      <p class="muted">Whether it is a family home or a commercial establishment, we take the same complete, detail-led approach from concept to completion.</p>
+      <p class="muted">From family homes to commercial establishments, we bring the same detail-led approach to every project.</p>
     </div>
     <div class="segments">
       <article class="segment reveal">
@@ -480,7 +485,7 @@ def home():
       <h2 class="h2" id="form-head">Discuss Your Project With Us</h2>
       <p class="lead">Share a few details about your residential or commercial project and our team will get in touch.</p>
       <ul class="contact-list" style="margin-top:28px">
-        <li><span class="ico">{icon("phone")}</span><div><h3>Phone</h3><a href="tel:{PHONE_HQ_TEL}">{PHONE_HQ}</a></div></li>
+        <li><span class="ico">{icon("phone")}</span><div><h3>Phone</h3>{phone_links()}</div></li>
         <li><span class="ico">{icon("pin")}</span><div><h3>Head office</h3><p>Keeranatham Road, Coimbatore &ndash; 641035</p><a class="link-arrow" href="/get-a-quote#locations" style="font-size:.95rem;margin-top:6px">All our locations {ARROW}</a></div></li>
       </ul>
     </div>
@@ -488,8 +493,8 @@ def home():
   </div>
 </section>
 '''
-    return page("/", "VVON | Interior & Exterior Solutions for Homes & Commercial Spaces",
-                "VVON delivers complete A–Z residential and commercial interior and exterior solutions in Coimbatore. Established in 2004, with 21+ years of experience and 60 completed projects.",
+    return page("/", "VVON | Interior & Exterior Solutions in Coimbatore",
+                "Complete A–Z interior and exterior solutions for homes and commercial spaces in Coimbatore. 21+ years of experience, 300+ projects completed. Get a quote.",
                 body, "/", overlay=True)
 
 
@@ -497,43 +502,35 @@ def home():
 SERVICES = [
     ("interior-designing", "Interior Designing", "residential-interior",
      "Contemporary home interior with walnut TV wall, false ceiling and natural light",
-     ["We create thoughtfully designed residential and commercial interiors that combine aesthetics, comfort and functionality.",
-      "From living rooms, bedrooms and wardrobes to offices and showrooms, we plan every element around how the space will be used, then guide you through each stage from concept to the final finishing touches."],
+     ["We design residential and commercial interiors that balance aesthetics, comfort and function, from living rooms and wardrobes to offices and showrooms."],
      ["Residential", "Commercial"]),
     ("exterior-designing", "Exterior Designing", "building-exterior",
      "White modern building exterior with wooden window screens against a blue sky",
-     ["We develop creative exterior design solutions that enhance the appearance, usability and character of residential and commercial properties.",
-      "Our exterior work includes sit-outs, outdoor living areas, landscaping and façade treatments that complement the building and suit everyday use."],
+     ["Sit-outs, outdoor living areas, landscaping and façade treatments that enhance the look and usability of your property."],
      ["Residential", "Commercial"]),
     ("front-elevation", "Front Elevation", "front-elevation",
      "Front elevation of a modern residence with wooden louvers, stone cladding and glass balcony",
-     ["We design distinctive building elevations that reflect architectural creativity, functionality and individual preferences.",
-      "We understand that the front elevation creates the first impression, so we balance proportion, materials and detailing to give every building a façade with lasting appeal."],
+     ["Distinctive elevations that balance proportion, materials and detailing for a lasting first impression."],
      ["Residential", "Commercial"]),
     ("civil-construction", "Civil Construction", "civil-construction",
      "Residential building under construction with concrete frame, brickwork and scaffolding",
-     ["We provide construction solutions with a focus on quality workmanship, practical planning and reliable execution.",
-      "From the structure to the finishing stages, our team coordinates every step so that design intent, quality and timelines are maintained throughout the project."],
+     ["Quality construction with practical planning, coordinated from structure to finishing to keep design, quality and timelines on track."],
      ["Residential", "Commercial"]),
     ("special-projects", "Special Projects", "wood-entryway",
      "Custom wooden entryway unit with built-in seating, shelving and concealed lighting",
-     ["We take on customised residential and commercial projects, delivering creative solutions based on individual requirements.",
-      "Whether it is a renovation, a redesign or a one-of-a-kind feature, we take your ideas and turn them into well-crafted spaces tailored to your taste."],
+     ["Renovations, redesigns and one-of-a-kind features, crafted to your individual requirements."],
      ["Residential", "Commercial"]),
     ("civil-engineering", "Civil Engineering", "commercial-exterior",
      "Modern multi-storey commercial building with glass storefront",
-     ["We combine engineering expertise and practical planning to deliver functional and well-executed building solutions.",
-      "Our engineering input ensures that every space we design is structurally sound, practical to build and suited to its long-term use."],
+     ["Engineering input that keeps every design structurally sound, practical to build and suited to long-term use."],
      ["Residential", "Commercial"]),
     ("home-theater-setup", "Home Theater Setup", "home-theater",
      "Private home theatre with tiered recliner seating, acoustic wall panels and projection screen",
-     ["We create customised home entertainment environments with thoughtful interior planning, comfort and functional design.",
-      "From seating layout and acoustic treatment to lighting and finishes, we design home theatres that deliver an immersive experience and fit seamlessly into your home."],
+     ["Custom home theatres with planned seating, acoustics and lighting for an immersive experience at home."],
      ["Residential"]),
     ("modular-kitchen", "Modular Kitchen", "modular-kitchen",
      "L-shaped modular kitchen with sage-grey cabinets, quartz countertop and tall pantry unit",
-     ["We design practical and stylish modular kitchens tailored to available space, storage requirements and customer preferences.",
-      "Each module is customisable, from cabinet layouts and finishes to countertops and appliances, so your kitchen works efficiently and looks the way you want."],
+     ["Practical, stylish modular kitchens with customisable layouts, finishes and storage to suit your space."],
      ["Residential", "Commercial"]),
 ]
 
@@ -543,43 +540,35 @@ SERVICES = [
 CATEGORIES = [
     ("residential-interior", "Residential Interior Solutions", "residential-interior",
      "Contemporary home interior with walnut panelling, dining area and warm lighting",
-     ["We design and execute complete home interiors that are comfortable, functional and personal to the way you live.",
-      "From living rooms, bedrooms and wardrobes to kitchens and entertainment spaces, we plan every room around your lifestyle and guide the work from concept to the final finishing touches."],
+     ["Complete home interiors in Coimbatore, from living rooms, bedrooms and wardrobes to kitchens and entertainment spaces, planned around your lifestyle."],
      "Residential", ["interior-designing", "modular-kitchen", "home-theater-setup"]),
     ("residential-exterior", "Residential Exterior Solutions", "front-elevation",
      "Modern residence front elevation with wooden louvers and stone cladding at dusk",
-     ["We create home exteriors that combine curb appeal with everyday practicality.",
-      "Our residential exterior work covers front elevations, sit-outs, outdoor living areas and landscaping, designed to complement the architecture of your home and suit daily use."],
+     ["Front elevations, sit-outs, outdoor living areas and landscaping that complement your home and add curb appeal."],
      "Residential", ["exterior-designing", "front-elevation"]),
     ("commercial-interior", "Commercial Interior Solutions", "commercial-interior",
      "Modern office interior with wooden slatted ceiling and glass meeting room",
-     ["We deliver professional interiors for offices, showrooms, retail outlets and other commercial establishments.",
-      "We plan each space around how your team works and how your customers move through it, creating functional business environments that reflect your brand."],
+     ["Functional interiors for offices, showrooms and retail outlets, planned around your team, your customers and your brand."],
      "Commercial", ["interior-designing", "special-projects"]),
     ("commercial-exterior", "Commercial Exterior Solutions", "commercial-exterior",
      "Modern commercial building facade with wooden fins and glass storefront",
-     ["We design commercial façades and exteriors that present your business with confidence.",
-      "Our commercial exterior solutions balance visual presence, durability and function, giving your premises a professional first impression."],
+     ["Commercial façades that balance visual presence, durability and function for a professional first impression."],
      "Commercial", ["exterior-designing", "front-elevation"]),
     ("complete-home", "Complete Home Interior &amp; Exterior Works", "hero-villa",
      "Modern two-storey villa with white walls, teak wood soffits and tropical landscaping",
-     ["We take complete responsibility for your home, inside and out, from planning and construction to interiors and exteriors.",
-      "With one experienced team managing every stage, your home is designed and executed as a single, coordinated project, with consistent quality and attention to detail throughout."],
+     ["Construction, interiors and exteriors managed by one team as a single, coordinated project with consistent quality."],
      "Residential", ["civil-construction", "civil-engineering", "interior-designing", "exterior-designing"]),
     ("complete-commercial", "Complete Commercial Interior &amp; Exterior Works", "building-exterior",
      "White modern building exterior with wooden window screens against a blue sky",
-     ["We handle complete commercial projects, bringing construction, interiors and exteriors together under one team.",
-      "We plan each project around your business requirements and coordinate every stage so that design intent, quality and timelines are maintained from start to finish."],
+     ["Commercial construction, interiors and exteriors under one team, with design intent, quality and timelines maintained throughout."],
      "Commercial", ["civil-construction", "civil-engineering", "interior-designing", "exterior-designing"]),
     ("space-planning", "Space Planning and Design", "bedroom",
      "Serene bedroom interior with natural textures and garden view",
-     ["We plan spaces that work as well as they look.",
-      "Through careful space planning, we organise layouts, circulation, storage and lighting so that every residential and commercial space makes the best use of the available area."],
+     ["Layouts, circulation, storage and lighting planned to make the best use of every residential and commercial space."],
      "Residential &amp; Commercial", ["interior-designing", "civil-engineering"]),
     ("customised-solutions", "Customised Design and Execution Solutions", "wood-entryway",
      "Custom wooden entryway unit with built-in seating, shelving and concealed lighting",
-     ["We take on customised projects for clients who need a solution designed specifically for them.",
-      "Whether it is a renovation, a redesign or a one-of-a-kind feature, we take your ideas and turn them into well-crafted spaces tailored to your requirements."],
+     ["Renovations, redesigns and one-of-a-kind features, designed and executed to your exact requirements."],
      "Residential &amp; Commercial", ["special-projects"]),
 ]
 
@@ -609,7 +598,7 @@ def services():
   <div class="container">
     <span class="eyebrow reveal">Our services</span>
     <h1 class="display reveal">Complete Interior &amp; Exterior Solutions for Every Space.</h1>
-    <p class="lead reveal">We provide end-to-end interior and exterior solutions for residential and commercial projects, transforming ideas into beautifully designed and functional spaces.</p>
+    <p class="lead reveal">End-to-end interior and exterior solutions for residential and commercial projects in Coimbatore.</p>
     <nav class="svc-index reveal" aria-label="Services on this page">{index}</nav>
   </div>
 </section>
@@ -622,7 +611,7 @@ def services():
   <div class="container">
     <div class="section-head reveal">
       <div><span class="eyebrow">Specialised offerings</span><h2 class="h2" id="off-head">Specialised Works Within Our A&ndash;Z Solutions.</h2></div>
-      <p class="muted">Our interior and exterior solutions bring together the specialised works each project needs. These offerings are available as part of a complete project or individually.</p>
+      <p class="muted">Available as part of a complete project or individually.</p>
     </div>
     <div class="cards cards--4">{offerings}</div>
   </div>
@@ -633,14 +622,14 @@ def services():
     <div class="band reveal">
       <span class="eyebrow" style="color:rgba(255,255,255,.6)">Start a project</span>
       <h2 class="h2">Have a Residential or Commercial Project in Mind?</h2>
-      <p class="lead measure">Tell us about your space and requirements. We will help you plan the right combination of design and execution, from a single room to a complete building.</p>
+      <p class="lead measure">From a single room to a complete building, tell us your requirements and we will plan the right solution.</p>
       <div class="btn-row"><a class="btn btn--light" href="/get-a-quote">Discuss Your Project {ARROW}</a><a class="btn btn--ghost-light" href="/get-a-quote#contact">Contact Our Team</a></div>
     </div>
   </div>
 </section>
 '''
-    return page("/services", "Residential & Commercial Interior & Exterior Solutions | VVON",
-                "Complete A–Z interior and exterior solutions from VVON for residential and commercial projects: complete home and commercial works, space planning and customised design and execution.",
+    return page("/services", "Interior & Exterior Services in Coimbatore | VVON",
+                "Interior and exterior services in Coimbatore for homes and businesses: modular kitchens, front elevations, space planning, construction and complete projects.",
                 body, "/services", og_image="residential-interior")
 
 
@@ -671,10 +660,9 @@ def about():
   <div class="container split split--5-7">
     <div class="reveal"><span class="eyebrow">Who we are</span><h2 class="h2" id="intro-head">Established 2004. Built on experience.</h2></div>
     <div class="prose reveal reveal-d1">
-      <p>VVON is a professional interior and exterior solutions company established in 2004, delivering comprehensive design and execution services for residential and commercial projects.</p>
-      <p>With over 21 years of experience and 60 successfully completed projects, we understand the importance of combining aesthetics, functionality and quality in every project.</p>
-      <p>We take pride in understanding our clients' requirements and transforming their ideas into thoughtfully designed spaces.</p>
-      <p>Our approach focuses on creativity, innovation, attention to detail and customer satisfaction.</p>
+      <p>Established in 2004, VVON is a Coimbatore-based interior and exterior solutions company offering complete design and execution for residential and commercial projects.</p>
+      <p>With 21+ years of experience and 300+ projects completed, we combine aesthetics, functionality and quality in every space we deliver.</p>
+      <p>We listen to our clients&rsquo; requirements and turn their ideas into thoughtfully designed spaces, with a focus on creativity, detail and customer satisfaction.</p>
     </div>
   </div>
   <div class="container" style="margin-top:clamp(48px,6vw,80px)">{STATS}</div>
@@ -701,8 +689,8 @@ def about():
 
 {VALUES_BAND}
 '''
-    return page("/about-us", "About VVON | Interior & Exterior Solutions Since 2004",
-                "Established in 2004, VVON delivers complete A–Z interior and exterior solutions for residential and commercial projects, with 21+ years of experience and 60 projects completed.",
+    return page("/about-us", "About VVON | Coimbatore Interior & Exterior Experts Since 2004",
+                "Since 2004, VVON delivers complete A–Z interior and exterior solutions in Coimbatore: 21+ years of experience, 300+ projects completed and 7 ongoing.",
                 body, "/about-us", og_image="wood-entryway")
 
 
@@ -727,7 +715,7 @@ def quote():
         <li><span class="ico">{icon("pin")}</span><div><h3>Head office</h3><p>Keeranatham Road, Coimbatore &ndash; 641035</p><a class="link-arrow" href="#locations" style="font-size:.95rem;margin-top:6px">All our locations {ARROW}</a></div></li>
         <li><span class="ico">{icon("clock")}</span><div><h3>Office hours</h3><p>Monday &ndash; Friday: 9AM &ndash; 6PM</p></div></li>
         <li><span class="ico">{icon("mail")}</span><div><h3>Email</h3><a href="mailto:{EMAIL}">{EMAIL}</a></div></li>
-        <li><span class="ico">{icon("phone")}</span><div><h3>Phone</h3><a href="tel:{PHONE_QUOTE_TEL}">{PHONE_QUOTE}</a></div></li>
+        <li><span class="ico">{icon("phone")}</span><div><h3>Phone</h3>{phone_links()}</div></li>
       </ul>
       <div class="figure figure--32" style="margin-top:32px">{img("building-exterior", "White modern building exterior with wooden window screens", "(max-width:880px) 100vw, 40vw")}</div>
     </aside>
@@ -738,7 +726,7 @@ def quote():
   <div class="container">
     <div class="section-head reveal">
       <div><span class="eyebrow">Our locations</span><h2 class="h2" id="loc-head">Where to Find Us</h2></div>
-      <p class="muted">Our locations in Coimbatore. For project enquiries, please contact our team by phone or email.</p>
+      <p class="muted">Our locations in Coimbatore. For project enquiries, call or email our team.</p>
     </div>
     <div class="locations locations--{len(LOCATIONS)}">
       {"".join(f'<article class="location reveal reveal-d{i}" id="loc-{key}"><span class="ico">{icon("pin")}</span><h3>{heading}</h3>{address_html(name, lines)}</article>' for i, (key, heading, name, lines) in enumerate(LOCATIONS))}
@@ -747,7 +735,7 @@ def quote():
 </section>
 '''
     return page("/get-a-quote", "Get a Quote | VVON Interior & Exterior Solutions, Coimbatore",
-                "Discuss your residential or commercial interior and exterior project with VVON. Share your requirements and our team will get back to you shortly.",
+                "Get a quote for interior and exterior work in Coimbatore. Call +91 95142 51222 or +91 80988 22220, or share your project details online.",
                 body, "/get-a-quote", og_image="building-exterior")
 
 

@@ -48,7 +48,7 @@ Blog article bodies are in `content/post1.html` and `content/post2.html`.
 `_source-images/` holds the full-size originals and render masters (55 MB). The site never references it, so exclude it from deployment.
 
 ## Open client confirmations
-- Footer phone **+91 91592 36999** and Get a Quote phone **98422 10045** are both kept. Which is primary?
+- Official phone numbers (+91 95142 51222, +91 80988 22220) are set in `PHONES` in `build.py`. No WhatsApp link is configured yet; confirm which number uses WhatsApp before adding one.
 - **House Address:** the brief asks to keep a "previously provided" house address, but none was ever provided to this project. Add its lines to `HOUSE_ADDRESS_LINES` in `build.py` and rebuild. The House Address section then appears in the footer and on the Get a Quote page. Until then it stays hidden.
 - **Google Maps links** for Head Office (Keeranatham Road, 641035) and Warehouse (Chinnavedampatti, 641049) are not added yet. Add them only after the client sends verified map pins.
 - Structured data lists one business only, at the Head Office address. The Warehouse and House Address are not added as separate business locations.

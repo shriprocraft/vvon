@@ -96,6 +96,8 @@ p { margin: 0 0 1em; }
 .nav-links a[aria-current="page"] { opacity: 1; }
 .nav-links .nav-cta { margin-left: 8px; min-height: 42px; padding: 0 18px; font-size: .95rem; opacity: 1; }
 .nav-links .nav-cta::after { display: none; }
+.nav-links .nav-phone a { font-weight: 500; white-space: nowrap; opacity: 1; }
+@media (min-width: 921px) and (max-width: 1200px) { .nav-links .nav-phone { display: none; } }
 .site-header--overlay:not(.is-scrolled) .nav-cta { --b: #fff; --f: var(--ink); }
 .nav-toggle { display: none; background: none; border: 0; width: 44px; height: 44px; padding: 10px; cursor: pointer; }
 .nav-toggle span { display: block; height: 1.5px; background: currentColor; margin: 6px 0; transition: transform .25s, opacity .25s; }
@@ -109,6 +111,7 @@ p { margin: 0 0 1em; }
   .nav-links a { font-family: var(--font-display); font-size: 1.8rem; letter-spacing: -0.02em; }
   .nav-open .nav-links { opacity: 1; visibility: visible; }
   .nav-open .site-header, .nav-open .site-header--overlay { color: var(--ink); }
+  .nav-links .nav-phone a { font-family: var(--font-body); font-size: 1.15rem; letter-spacing: 0; }
   .nav-cta { margin: 12px 0 0; --b: var(--ink) !important; --f: #fff !important; font-size: 1rem !important; }
   body.nav-open { overflow: hidden; }
 }
