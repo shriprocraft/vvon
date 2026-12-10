@@ -189,6 +189,7 @@ FOOTER = f'''<footer class="site-footer">
       <span>&copy; <span data-year>2026</span> VVON. All rights reserved.</span>
       <a href="#main">Back to top &uarr;</a>
     </div>
+    <p class="footer-credit">Crafted by <a href="https://shriprocraft.com/" target="_blank" rel="noopener noreferrer">Shri Pro Craft</a></p>
   </div>
 </footer>'''
 

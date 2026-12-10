@@ -335,6 +335,9 @@ a.chip:hover { border-color: var(--ink); }
 .footer-bottom { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: .9rem; }
 .footer-bottom a { text-decoration: none; }
 .footer-bottom a:hover { color: var(--ink); }
+.footer-credit { margin: 18px 0 0; text-align: center; color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
+.footer-credit a { display: inline-block; padding: 6px 2px; color: var(--ink-2); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; text-decoration-color: transparent; transition: color .2s ease, text-decoration-color .2s ease; }
+.footer-credit a:hover, .footer-credit a:focus-visible { color: var(--ink); text-decoration-color: currentColor; }
 
 /* Toasts */
 .toasts { position: fixed; z-index: 300; right: 20px; bottom: 20px; display: grid; gap: 10px; width: min(380px, calc(100vw - 40px)); }
